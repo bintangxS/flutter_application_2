@@ -1,5 +1,7 @@
 void perulanganTanpahenti(){
+  for(;;){
   print('Perulangan tanpa henti');
+}
 }
 
 void perulanganFor(){

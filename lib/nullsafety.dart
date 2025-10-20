@@ -9,7 +9,7 @@ void nullCheck(){
 }
 
 void konversiNull(){
-  String name = 'Eko';
+  String name = 'Bintang';
   String? nullableName = name;
 
   int? nullableNumber;
