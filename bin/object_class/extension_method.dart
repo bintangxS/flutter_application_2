@@ -10,7 +10,3 @@ extension goodByeOnPerson on Person {
     print('Goodbye $name, from $nama');
   }
 }
-void main(){
-  var Person1 = Person();
-  Person1.sayGoodBye("World");
-}
